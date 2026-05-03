@@ -1,0 +1,4 @@
+Conversation removed from Inbox
+  Undo
+1 of 130
+<!DOCTYPE html> <html> <head> <title>Solar Punk Game</title> <style> body { text-align: center; font-family: Arial; background: linear-gradient(#222, #4caf50); color: white; } h1 { margin-top: 20px; } .stats { margin: 20px; font-size: 20px; } button { padding: 15px 25px; margin: 10px; font-size: 16px; border: none; border-radius: 10px; cursor: pointer; } .tree { background: green; color: white; } .solar { background: orange; } .wind { background: skyblue; } .city { width: 300px; height: 150px; margin: auto; background: grey; border-radius: 10px; margin-top: 20px; transition: 0.5s; } </style> </head> <body> <h1>🌱 Solar Punk City</h1> <div class="stats"> Pollution: <span id="pollution">100</span>% <br> Energy: <span id="energy">0</span> ⚡ </div> <button class="tree" onclick="plantT
